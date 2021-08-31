@@ -524,7 +524,7 @@ cancelMark.cancel('Canceled request!')
 
 <br>
 
-### Other Axle Methods
+### Other Axle Methods and Properties
 
 #### Axle.all([])
 
@@ -543,18 +543,11 @@ Uses Promise.all() to run multiple AxleRequests.
 
 <br>
 
-#### Axle.cancelMark()
+#### Axle.cancelMark
 
-Creates and Returns an instance of a CancelMark.
+The CancelMark class exported as a property of the [Axle Object](#axle-object).
 
-##### Parameters
-| -         | -                      |
-|-----------|------------------------|
-| Parameter | -                      |
-| Type      | -                      |
-| Default   | -                      |
-
-##### Return Value
+##### Type
 
 `CancelMark`
 
@@ -562,7 +555,7 @@ Creates and Returns an instance of a CancelMark.
 
 #### Axle.use()
 
-Tells Axle to use a middleware
+Tells Axle to use a middleware function.
 
 ##### Parameters
 | -         | 1                      |
@@ -579,7 +572,7 @@ Tells Axle to use a middleware
 
 #### Axle.useOptions()
 
-Tells Axle to use a middleware option
+Tells Axle to use a middleware option.
 
 ##### Parameters
 | -         | 1                      |

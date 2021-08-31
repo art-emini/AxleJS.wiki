@@ -482,7 +482,7 @@ Returns Headers instead of AxleHeaders.
 
 <br>
 
-### CancelMark
+### AxleCancelMark
 
 #### Methods
 
@@ -494,11 +494,11 @@ Runs AbortController.abort() to cancel the request and if a message is passed it
 
 ##### signal: AbortSignal
 
-The AbortSignal to pass to your request's signal option. Needed to run CancelMark.cancel().
+The AbortSignal to pass to your request's signal option. Needed to run AxleCancelMark.cancel().
 
 #### How to use
 
-CancelMark uses an AbortController and an AbortSignal to cancel a request. \
+AxleCancelMark uses an AbortController and an AbortSignal to cancel a request. \
 Example:
 
 ```js
@@ -545,11 +545,11 @@ Uses Promise.all() to run multiple AxleRequests.
 
 #### Axle.cancelMark
 
-The CancelMark class exported as a property of the [Axle Object](#axle-object).
+The AxleCancelMark class exported as a property of the [Axle Object](#axle-object).
 
 ##### Type
 
-`CancelMark`
+`AxleCancelMark`
 
 <br>
 

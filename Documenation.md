@@ -2,7 +2,7 @@
 
 This Github Wiki serves as documentation for AxleJS.
 
-Documentation for version 1.1.0.
+Documentation for version 1.1.1.
 
 ## Exports
 
